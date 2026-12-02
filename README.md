@@ -1,51 +1,30 @@
 # RUA 85 · Drop 01 — Território
 
-Campanha digital e loja demonstrativa de uma marca fictícia de streetwear de Fortaleza. O projeto reúne um editorial, seis peças conceituais e uma experiência de compra para portfólio.
+Campanha digital e loja demonstrativa para uma marca fictícia de streetwear de Fortaleza. O site usa HTML, CSS e JavaScript nativos. Imagens, fontes e ícones são servidos localmente.
 
-## Execução
+## Executar e publicar
 
-Com Node.js 22 ou superior, abra a pasta do projeto e execute:
+Extraia todos os arquivos e abra `index.html` no navegador. Para testar a persistência da sacola de forma consistente, use um servidor HTTP estático. Se você tiver Python, execute `python -m http.server 8000` na pasta e abra http://localhost:8000.
 
-```bash
-npm ci
-npm run dev
-```
+Na Vercel, importe o repositório como projeto estático, selecione o preset Other e deixe o comando de build vazio e configure o diretório de saída como `.`. O site pode ser servido diretamente da raiz do repositório. Também funciona em hospedagens estáticas equivalentes.
 
-Abra http://localhost:3000. Para validar e servir a versão de produção:
+## Funcionalidades
 
-```bash
-npm run lint
-npm run typecheck
-npm run build
-npm start
-```
-
-Na Vercel, importe a pasta como um projeto Next.js. Use o preset Next.js e os comandos de instalação e build padrão. O aplicativo não exige variáveis de ambiente ou serviços externos.
-
-## Experiência
-
-- Filtros de camisetas, moletons e acessórios e visualização rápida com seleção de variantes.
-- Sacola lateral com contador, subtotal em reais, quantidades editáveis e persistência por navegador em LocalStorage.
-- Galeria de quatro imagens, navegação móvel e diálogos nativos com Escape e devolução de foco.
-- Newsletter com validação no navegador. Inscrição e finalização são simulações. O formulário não transmite nem armazena os dados.
-- HTML semântico, metadados, imagens locais em WebP, fontes locais e respeito à preferência por movimento reduzido.
-
-A aplicação usa Next.js App Router, React, TypeScript, Tailwind CSS, CSS com tokens, Motion e Lucide React. As variantes usam o mesmo desenho técnico de cada peça, com mudança de cor ao selecionar. Os preços são armazenados em centavos.
+- Seis peças com filtros, visualização rápida e seleção de cor, tamanho e quantidade.
+- Sacola com contador, subtotal em reais, edição, remoção e persistência em LocalStorage.
+- Lookbook com galeria por teclado, navegação móvel e diálogos nativos com Escape.
+- Newsletter com validação do navegador e confirmação demonstrativa. O e-mail não é enviado ou armazenado.
+- Finalização simulada, sem cobrança, envio de pedidos ou coleta de dados bancários.
 
 ## Direção de arte
 
-O número 85 remete ao DDD de Fortaleza. O hero combina uma fotografia em preto e branco com o recorte laranja de um cartaz. O verde ácido marca ações e estados selecionados. Barlow Condensed dá escala às manchetes, Space Mono identifica preços e legendas, e Arial é usada nos textos corridos. O conjunto usa bordas pretas, superfícies chapadas, sombras rígidas e grão discreto nos desenhos de produto.
+O número 85 remete ao DDD de Fortaleza. O hero combina fotografia em preto e branco com um recorte laranja de cartaz. Verde ácido sinaliza ações e seleções. Barlow Condensed dá escala às manchetes e Space Mono identifica preços e legendas. A linguagem visual adota bordas pretas, cores chapadas, sombras rígidas e grão discreto nos desenhos das peças.
+
+As referências foram design-taste-frontend, web-design-guidelines e Neobrutalism/Bold, do Awesome Design Skills. Os tamanhos e estados das peças são representados com desenhos vetoriais que mudam de cor de acordo com a seleção.
 
 ## Créditos e licenças
 
-- Fotografias sintéticas originais da campanha, geradas com a ferramenta integrada OpenAI ImageGen e preparadas em quatro WebP locais em `public/`. Os retratos representam personagens fictícios e compõem um cenário inspirado em Fortaleza.
-- Prompt de campanha: folha de contato 2 × 2 com retrato de modelo de camiseta preta sob viaduto, retrato ao sol de modelo de camiseta off-white, dupla em frente a portão industrial e macro de malha com assinatura RUA 85. Direção analógica, concreto, luz dura e nenhuma marca de terceiros. 
-- Marca tipográfica, textos e desenhos de peças criados para este projeto.
-- Barlow Condensed (Jeremy Tribby) e Space Mono (Colophon Foundry), distribuídas pelo Fontsource sob a SIL Open Font License 1.1. Os pacotes incluem os textos de licença.
-- Ícones Lucide, sob licença ISC, com atribuições incluídas no pacote.
-
-## Referências de implementação
-
-Foram executadas as instalações locais de Taste Skill, Vercel Agent Skills e Awesome Design Skills. A aplicação incorpora a direção fotográfica e a entrada do hero de design-taste-frontend, carregamento seletivo de imagens e estado derivado de vercel-react-best-practices, e critérios de teclado, foco e formulários de web-design-guidelines. Neobrutalism orienta bordas, superfícies e seleção. Bold orienta escala e peso tipográficos. A paleta e as fontes seguem o briefing.
-
-As skills são ferramentas de desenvolvimento e ficam fora do pacote da aplicação.
+- Editorial original gerado com OpenAI ImageGen. As quatro imagens WebP mostram personagens fictícios em cenários inspirados em Fortaleza. A direção inclui concreto, luz dura, retratos junto a um viaduto e um portão, e um macro da malha com assinatura RUA 85.
+- Marca tipográfica, textos e desenhos de peças criados para o projeto.
+- Barlow Condensed (Jeremy Tribby) e Space Mono (Colophon Foundry), distribuídas pelo Fontsource sob SIL Open Font License 1.1. Os textos de licença acompanham as fontes em `public/`.
+- Ícones Lucide com atribuições e licenças em `public/lucide-LICENSE.txt`.
